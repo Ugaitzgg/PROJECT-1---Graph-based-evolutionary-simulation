@@ -8,7 +8,7 @@
 // ---------------------------------------------------------------------------
 #include <AEEngine.h>
 #include "Engine\Engine.h"
-#include "Demos\GameStates.h"
+#include "Game\GameStates.h"
 
 int main()
 {

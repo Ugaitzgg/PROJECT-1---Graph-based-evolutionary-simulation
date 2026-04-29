@@ -96,10 +96,10 @@
     <ClInclude Include="src\Game\GameStates.h">
       <Filter>Game</Filter>
     </ClInclude>
-    <ClInclude Include="src\Game\Graphs.h">
+    <ClInclude Include="src\Game\Nodes.h">
       <Filter>Game\AI</Filter>
     </ClInclude>
-    <ClInclude Include="src\Game\Nodes.h">
+    <ClInclude Include="src\Game\Virus.h">
       <Filter>Game\AI</Filter>
     </ClInclude>
   </ItemGroup>
@@ -114,6 +114,9 @@
       <Filter>Game\AI</Filter>
     </ClCompile>
     <ClCompile Include="src\Game\Nodes.cpp">
+      <Filter>Game</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Game\Virus.cpp">
       <Filter>Game</Filter>
     </ClCompile>
   </ItemGroup>

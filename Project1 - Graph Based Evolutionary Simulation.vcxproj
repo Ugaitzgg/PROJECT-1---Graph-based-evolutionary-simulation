@@ -163,13 +163,14 @@
     <ClInclude Include="src\Engine\Utils\Utils.h" />
     <ClInclude Include="src\Game\Common.h" />
     <ClInclude Include="src\Game\GameStates.h" />
-    <ClInclude Include="src\Game\Graphs.h" />
     <ClInclude Include="src\Game\Nodes.h" />
+    <ClInclude Include="src\Game\Virus.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="src\Game\Common.cpp" />
     <ClCompile Include="src\Game\MyDemo.cpp" />
     <ClCompile Include="src\Game\Nodes.cpp" />
+    <ClCompile Include="src\Game\Virus.cpp" />
     <ClCompile Include="src\Main.cpp" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
